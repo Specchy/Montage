@@ -1,0 +1,402 @@
+<mxfile host="app.diagrams.net" modified="2025-12-05T16:00:00.000Z" agent="ChatGPT" version="24.7.7">
+  <!-- ===================================================== -->
+  <!--  PAGE 1 : DIAGRAMME DE CAS D'UTILISATION              -->
+  <!-- ===================================================== -->
+  <diagram id="UC1" name="1 - Cas d'utilisation">
+    <mxGraphModel dx="2000" dy="2000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" math="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- Rectangle système -->
+        <mxCell id="systemBox" value="Application de gestion du montage d’un ascenseur duplex à Saxon" style="rounded=0;strokeWidth=2;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="380" y="80" width="900" height="650" as="geometry"/>
+        </mxCell>
+
+        <!-- ACTEURS -->
+        <mxCell id="actorChef" value="Chef de projet&#10;KONE" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" vertex="1" parent="1">
+          <mxGeometry x="120" y="140" width="60" height="80" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="actorMonteurs" value="Monteurs&#10;KONE" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" vertex="1" parent="1">
+          <mxGeometry x="120" y="320" width="60" height="80" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="actorMO" value="Maître&#10;d’ouvrage" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1320" y="180" width="60" height="80" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="actorTUV" value="Organisme&#10;de contrôle&#10;(TÜV)" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1320" y="360" width="60" height="80" as="geometry"/>
+        </mxCell>
+
+        <!-- CAS D’UTILISATION -->
+        <mxCell id="ucCreer" value="Créer / configurer&#10;un projet de montage" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="systemBox">
+          <mxGeometry x="120" y="40" width="220" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="ucPlanifier" value="Planifier phases&#10;et ressources de montage" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="systemBox">
+          <mxGeometry x="120" y="140" width="240" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="ucAvancement" value="Suivre l’avancement&#10;du montage" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="systemBox">
+          <mxGeometry x="450" y="110" width="210" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="ucIncidents" value="Gérer les demandes&#10;et incidents de chantier" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="systemBox">
+          <mxGeometry x="450" y="220" width="230" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="ucTests" value="Gérer tests, mise en&#10;service et réception" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="systemBox">
+          <mxGeometry x="450" y="340" width="240" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="ucDocs" value="Gérer la&#10;documentation de projet" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="systemBox">
+          <mxGeometry x="780" y="220" width="230" height="70" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="ucConsultMO" value="Consulter l’état&#10;d’avancement / PV" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="systemBox">
+          <mxGeometry x="780" y="110" width="230" height="70" as="geometry"/>
+        </mxCell>
+
+        <!-- LIENS ACTEURS - USE CASES -->
+        <!-- Chef de projet -->
+        <mxCell id="edgeChefCreer" edge="1" parent="1" source="actorChef" target="ucCreer" style="endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edgeChefPlanifier" edge="1" parent="1" source="actorChef" target="ucPlanifier" style="endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edgeChefAvancement" edge="1" parent="1" source="actorChef" target="ucAvancement" style="endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edgeChefIncidents" edge="1" parent="1" source="actorChef" target="ucIncidents" style="endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edgeChefTests" edge="1" parent="1" source="actorChef" target="ucTests" style="endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edgeChefDocs" edge="1" parent="1" source="actorChef" target="ucDocs" style="endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Monteurs -->
+        <mxCell id="edgeMonteursAvancement" edge="1" parent="1" source="actorMonteurs" target="ucAvancement" style="endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edgeMonteursIncidents" edge="1" parent="1" source="actorMonteurs" target="ucIncidents" style="endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Maître d’ouvrage -->
+        <mxCell id="edgeMOConsult" edge="1" parent="1" source="actorMO" target="ucConsultMO" style="endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edgeMOTests" edge="1" parent="1" source="actorMO" target="ucTests" style="endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- TÜV -->
+        <mxCell id="edgeTUVTests" edge="1" parent="1" source="actorTUV" target="ucTests" style="endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edgeTUVDcos" edge="1" parent="1" source="actorTUV" target="ucDocs" style="endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+
+  <!-- ===================================================== -->
+  <!--  PAGE 2 : ACTIVITÉ - PLANIFIER PHASES & RESSOURCES    -->
+  <!-- ===================================================== -->
+  <diagram id="ACT1" name="2 - Activité - Planifier montage">
+    <mxGraphModel dx="2000" dy="2000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" math="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="10" parent="0"/>
+
+        <!-- Start -->
+        <mxCell id="act1_start" style="ellipse;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="10">
+          <mxGeometry x="120" y="80" width="30" height="30" as="geometry"/>
+        </mxCell>
+
+        <!-- Actions -->
+        <mxCell id="act1_a1" value="Créer le projet&#10;de montage" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="10">
+          <mxGeometry x="220" y="70" width="220" height="50" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="act1_a2" value="Saisir les données&#10;de base (site, type, dates)" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="10">
+          <mxGeometry x="480" y="70" width="260" height="50" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="act1_a3" value="Définir les phases&#10;de montage" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="10">
+          <mxGeometry x="800" y="70" width="220" height="50" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="act1_a4" value="Décomposer les phases&#10;en tâches détaillées" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="10">
+          <mxGeometry x="220" y="190" width="260" height="50" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="act1_a5" value="Estimer la durée de&#10;chaque tâche" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="10">
+          <mxGeometry x="520" y="190" width="220" height="50" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="act1_a6" value="Tenir compte des contraintes&#10;GC / maître d’ouvrage" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="10">
+          <mxGeometry x="820" y="190" width="260" height="50" as="geometry"/>
+        </mxCell>
+
+        <!-- Décision ressources -->
+        <mxCell id="act1_dec1" value="Ressources&#10;suffisantes ?" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="10">
+          <mxGeometry x="380" y="310" width="120" height="80" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="act1_a7" value="Adapter le planning&#10;ou négocier les dates" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="10">
+          <mxGeometry x="180" y="430" width="260" height="60" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="act1_a8" value="Affecter les monteurs&#10;et ressources" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="10">
+          <mxGeometry x="620" y="310" width="240" height="50" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="act1_a9" value="Valider le planning&#10;et le communiquer" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="10">
+          <mxGeometry x="920" y="310" width="240" height="50" as="geometry"/>
+        </mxCell>
+
+        <!-- End -->
+        <mxCell id="act1_end" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;" vertex="1" parent="10">
+          <mxGeometry x="1220" y="315" width="40" height="40" as="geometry"/>
+        </mxCell>
+
+        <!-- Flèches -->
+        <mxCell id="e1" edge="1" parent="10" source="act1_start" target="act1_a1" style="endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="10" source="act1_a1" target="act1_a2" style="endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="10" source="act1_a2" target="act1_a3" style="endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="10" source="act1_a3" target="act1_a4" style="endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="330" y="165" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="10" source="act1_a4" target="act1_a5" style="endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="10" source="act1_a5" target="act1_a6" style="endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="10" source="act1_a6" target="act1_dec1" style="endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="440" y="300" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Décision Oui / Non -->
+        <mxCell id="e8" value="Non" edge="1" parent="10" source="act1_dec1" target="act1_a7" style="endArrow=block;endFill=1;html=1;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="260" y="400" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e9" value="Oui" edge="1" parent="10" source="act1_dec1" target="act1_a8" style="endArrow=block;endFill=1;html=1;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="620" y="330" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Boucle retour après adaptation -->
+        <mxCell id="e10" edge="1" parent="10" source="act1_a7" target="act1_dec1" style="endArrow=open;endFill=0;html=1;dashed=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="380" y="330" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Suite après affectation -->
+        <mxCell id="e11" edge="1" parent="10" source="act1_a8" target="act1_a9" style="endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="10" source="act1_a9" target="act1_end" style="endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+
+  <!-- ===================================================== -->
+  <!--  PAGE 3 : ACTIVITÉ - TESTS, MISE EN SERVICE, RÉCEPTION -->
+  <!-- ===================================================== -->
+  <diagram id="ACT2" name="3 - Activité - Tests & réception">
+    <mxGraphModel dx="2000" dy="2000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" math="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="20" parent="0"/>
+
+        <!-- Start -->
+        <mxCell id="act2_start" style="ellipse;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="20">
+          <mxGeometry x="120" y="80" width="30" height="30" as="geometry"/>
+        </mxCell>
+
+        <!-- Actions principales -->
+        <mxCell id="act2_a1" value="Préparer le plan&#10;de tests (EN81, charge, duplex)" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="20">
+          <mxGeometry x="220" y="70" width="280" height="60" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="act2_a2" value="Planifier l’inspection&#10;avec l’organisme de contrôle" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="20">
+          <mxGeometry x="540" y="70" width="280" height="60" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="act2_a3" value="Informer monteurs, GC&#10;et maître d’ouvrage" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="20">
+          <mxGeometry x="880" y="70" width="260" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- Boucle de tests -->
+        <mxCell id="act2_a4" value="Exécuter un test prévu" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="20">
+          <mxGeometry x="260" y="200" width="220" height="50" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="act2_dec1" value="Test&#10;conforme ?" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="20">
+          <mxGeometry x="520" y="190" width="110" height="80" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="act2_a5" value="Enregistrer le résultat&#10;OK dans l’application" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="20">
+          <mxGeometry x="700" y="180" width="260" height="60" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="act2_a6" value="Créer une non-conformité&#10;et une action corrective" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="20">
+          <mxGeometry x="260" y="310" width="260" height="60" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="act2_a7" value="Corriger le problème&#10;et re-tester" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="20">
+          <mxGeometry x="560" y="310" width="220" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- Décision tous tests OK -->
+        <mxCell id="act2_dec2" value="Tous les tests&#10;sont OK ?" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="20">
+          <mxGeometry x="920" y="260" width="120" height="80" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="act2_a8" value="Générer le PV&#10;de tests" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="20">
+          <mxGeometry x="1120" y="260" width="200" height="50" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="act2_a9" value="Organiser la visite&#10;de réception avec le client" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="20">
+          <mxGeometry x="220" y="430" width="260" height="60" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="act2_a10" value="Réaliser la visite&#10;et discuter des réserves" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="20">
+          <mxGeometry x="520" y="430" width="260" height="60" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="act2_dec3" value="Réserves&#10;émises ?" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="20">
+          <mxGeometry x="820" y="420" width="110" height="80" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="act2_a11" value="Enregistrer les réserves&#10;et planifier la levée" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="20">
+          <mxGeometry x="1020" y="420" width="260" height="60" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="act2_a12" value="Clôturer la réception&#10;et archiver la documentation" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="20">
+          <mxGeometry x="1320" y="420" width="260" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- End -->
+        <mxCell id="act2_end" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=2;" vertex="1" parent="20">
+          <mxGeometry x="1620" y="425" width="40" height="40" as="geometry"/>
+        </mxCell>
+
+        <!-- Flèches -->
+        <mxCell id="ae1" edge="1" parent="20" source="act2_start" target="act2_a1" style="endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ae2" edge="1" parent="20" source="act2_a1" target="act2_a2" style="endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ae3" edge="1" parent="20" source="act2_a2" target="act2_a3" style="endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ae4" edge="1" parent="20" source="act2_a3" target="act2_a4" style="endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="280" y="210" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ae5" edge="1" parent="20" source="act2_a4" target="act2_dec1" style="endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Décision test conforme -->
+        <mxCell id="ae6" value="Oui" edge="1" parent="20" source="act2_dec1" target="act2_a5" style="endArrow=block;endFill=1;html=1;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ae7" value="Non" edge="1" parent="20" source="act2_dec1" target="act2_a6" style="endArrow=block;endFill=1;html=1;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="320" y="320" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Boucle non-conformité → re-test -->
+        <mxCell id="ae8" edge="1" parent="20" source="act2_a6" target="act2_a7" style="endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ae9" edge="1" parent="20" source="act2_a7" target="act2_dec1" style="endArrow=open;endFill=0;dashed=1;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="575" y="210" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Tous tests OK ? -->
+        <mxCell id="ae10" edge="1" parent="20" source="act2_a5" target="act2_dec2" style="endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="ae11" value="Non" edge="1" parent="20" source="act2_dec2" target="act2_a4" style="endArrow=open;endFill=0;dashed=1;html=1;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="360" y="220" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+
+        <mxCell id="ae12" value="Oui" edge="1" parent="20" source="act2_dec2" target="act2_a8" style="endArrow=block;endFill=1;html=1;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Suite réception -->
+        <mxCell id="ae13" edge="1" parent="20" source="act2_a8" target="act2_a9" style="endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="260" y="450" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ae14" edge="1" parent="20" source="act2_a9" target="act2_a10" style="endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ae15" edge="1" parent="20" source="act2_a10" target="act2_dec3" style="endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Réserves ? -->
+        <mxCell id="ae16" value="Oui" edge="1" parent="20" source="act2_dec3" target="act2_a11" style="endArrow=block;endFill=1;html=1;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="ae17" value="Non" edge="1" parent="20" source="act2_dec3" target="act2_a12" style="endArrow=block;endFill=1;html=1;labelBackgroundColor=#ffffff;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Retour après levée des réserves -->
+        <mxCell id="ae18" edge="1" parent="20" source="act2_a11" target="act2_dec3" style="endArrow=open;endFill=0;dashed=1;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="840" y="440" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Fin -->
+        <mxCell id="ae19" edge="1" parent="20" source="act2_a12" target="act2_end" style="endArrow=block;endFill=1;html=1;">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
